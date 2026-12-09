@@ -1,0 +1,41 @@
+# Core deep learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# HuggingFace
+transformers>=4.35.0
+datasets>=2.14.0
+accelerate>=0.24.0
+tokenizers>=0.14.0
+sentencepiece>=0.1.99
+evaluate>=0.4.0
+
+# OCR engines (PaddleOCR primary; EasyOCR / Tesseract used as fallbacks if installed)
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+# easyocr>=1.7.0
+# pytesseract>=0.3.10
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+
+# Data / ML
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# NLP metrics
+jiwer>=3.0.0
+seqeval>=1.2.2
+rouge-score>=0.1.2
+nltk>=3.8.0
+
+# Visualisation
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Web UI
+gradio>=4.0.0
+
+tqdm>=4.65.0

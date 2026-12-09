@@ -1,0 +1,30 @@
+{
+    "iam_handwriting": {
+        "dataset": "IAM Handwriting",
+        "total_samples": 10373,
+        "train_samples": 8298,
+        "val_samples": 1037,
+        "test_samples": 1038,
+        "avg_char_length": 43.27908994504965,
+        "max_char_length": 93,
+        "avg_word_length": 8.670779909380121,
+        "max_word_length": 22
+    },
+    "combined_document_understanding": {
+        "dataset": "FUNSD + CORD Combined",
+        "total_samples": 1099,
+        "train_samples": 879,
+        "val_samples": 109,
+        "test_samples": 111,
+        "source_funsd": 199,
+        "source_cord": 900,
+        "avg_words_per_doc": 47.60782529572339,
+        "max_words_per_doc": 433,
+        "label_distributions": {
+            "ANSWER": 27662,
+            "QUESTION": 16652,
+            "O": 6157,
+            "HEADER": 1850
+        }
+    }
+}
